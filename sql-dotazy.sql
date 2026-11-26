@@ -1,5 +1,6 @@
 -- GameZone – procvičené dotazy SQL
--- Nejprve spusťte databaze.sql v prázdné databázi.
+-- Otevřete hotovou databázi GameZone.db v DB Browser for SQLite.
+-- Alternativně spusťte databaze.sql v nové prázdné databázi.
 -- Každý dotaz lze spustit samostatně.
 -- Úlohy vycházejí z mých studijních cvičení, zápis byl sjednocen.
 

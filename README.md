@@ -72,12 +72,36 @@ ORDER BY stock DESC;
 
 Podmínka `stock > 0` vyřadí vyprodané hry. Řazení `ORDER BY stock DESC` zobrazí největší zásoby jako první.
 
-## Jak projekt vyzkoušet
+## Jak projekt vyzkoušet v DB Browser for SQLite
 
-1. Otevřete novou prázdnou databázi v prostředí podporujícím SQLite.
-2. Spusťte celý soubor [databaze.sql](databaze.sql).
-3. Spouštějte jednotlivé dotazy ze souboru [sql-dotazy.sql](sql-dotazy.sql).
-4. Porovnejte výsledky s tabulkou praktických cvičení.
+### Nejjednodušší postup: hotová databáze
+
+1. Stáhněte a nainstalujte bezplatný [DB Browser for SQLite](https://sqlitebrowser.org/dl/).
+2. [Stáhněte hotovou databázi GameZone.db](https://raw.githubusercontent.com/Nema4/gamezone-zaklady-sql/main/GameZone.db).
+3. V programu klikněte na **Open Database** (Otevřít databázi) a vyberte stažený soubor `GameZone.db`.
+4. Na záložce **Browse Data** (Procházet data) vyberte tabulku `games`. Zobrazí se všech sedm her.
+5. Na záložce **Execute SQL** (Spustit SQL) napište následující příkaz a klikněte na tlačítko ▶:
+
+```sql
+SELECT * FROM games;
+```
+
+Následně můžete spouštět a upravovat jednotlivé dotazy ze souboru [sql-dotazy.sql](sql-dotazy.sql). Hotová databáze již obsahuje tabulku i všechna data; není potřeba znovu spouštět `databaze.sql`.
+
+### Soubory v projektu
+
+| Soubor | Účel |
+| --- | --- |
+| [GameZone.db](GameZone.db) | Hotová SQLite databáze se sedmi hrami |
+| [databaze.sql](databaze.sql) | Textový skript pro vytvoření tabulky a vložení dat |
+| [sql-dotazy.sql](sql-dotazy.sql) | Textový soubor s devíti procvičenými dotazy |
+| [README.md](README.md) | Česká dokumentace a návod |
+
+### Alternativa: vytvoření databáze od začátku
+
+V DB Browser for SQLite klikněte na **New Database**, vytvořte novou prázdnou databázi, přejděte na **Execute SQL** a načtěte a spusťte celý soubor [databaze.sql](databaze.sql). Uložte změny pomocí **Write Changes**. Poté můžete spouštět dotazy ze souboru [sql-dotazy.sql](sql-dotazy.sql).
+
+Kontrola hotové databáze v SQLite 3.46.1: integrita v pořádku, sedm her a všech devět dotazů vrací očekávaný počet řádků.
 
 U dotazů bez řazení a u shodných hodnot v řadicím sloupci není konkrétní pořadí výsledků zaručeno.
 
